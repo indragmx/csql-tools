@@ -10,7 +10,7 @@ It will output in the cloud_sql_version.txt file:<br>
 - Days difference between the current version and the available maintenance version update<br>
 <br>
 After download, make sure to change the file mode to execute by running: chmod +x script.sh.<br>
-You can download the script [here](https://github.com/indragmx/csql-tools/blob/main/csql_mw_version.sh). <br>
+You can download these script file <a href="https://github.com/indragmx/csql-tools/blob/main/csql_mw_version.sh">CSQL Maintenance Version</a> <br>
   
   <li><strong>Check Cloud SQL Backup Size</strong></li>
 This is a script to check the Cloud SQL On Demand Backup size in your GCP Projects.<br>
@@ -18,16 +18,16 @@ This is a script to check the Cloud SQL On Demand Backup size in your GCP Projec
 1. -i  : Name of the Cloud SQL instance (Required)<br>
 2. -p  : The Project ID Google Cloud (Optional)<br>
 After download, make sure to change the file mode to execute by running: chmod +x script.sh.<br>
-You can download the acript file [here](https://github.com/indragmx/csql-tools/blob/main/check_csql_backup_size.sh).<br>
+You can download these script file <a href="https://github.com/indragmx/csql-tools/blob/main/check_csql_backup_size.sh">CSQL Backup Size</a><br>
 
   <li><strong>Check Cloud SQL Maintenance Window</strong></li>
 This is a script to check all of the Cloud SQL instances in the project that currently does not have maintenance window set.<br>
 After download, make sure to change the file mode to execute by running: chmod +x script.sh.<br>
-You can download the sh file [here](https://github.com/indragmx/csql-tools/blob/main/check_csql_mw.sh). <br>
+You can download these script file <a href="https://github.com/indragmx/csql-tools/blob/main/check_csql_mw.sh">CSQL Check Maintenance Window</a><br>
 
   <li><strong>Check and Set the Cloud SQL Maintenance Window</strong></li>
 The script will check all of the Cloud SQL instances in the project that currently does not have maintenance window set and then will set the maintenance window time to Week-2 on Monday at 00.00 UTC.<br>
 
 After download, make sure to change the file mode to execute by running: chmod +x script.sh.<br>
-You can download the sh file [here](https://github.com/indragmx/csql-tools/blob/main/checknset_csql_mw.sh).<br>
+You can download the script file <a href="https://github.com/indragmx/csql-tools/blob/main/checknset_csql_mw.sh">CSQL Check and Set Maintenance Window</a><br>
 </ol>
