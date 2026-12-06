@@ -1,6 +1,17 @@
 Various Tools that can be used to manage your Cloud SQL Instances.
 
-1. Check Cloud SQL Backup Size.
+1. Check the Current Version of Cloud SQL Instance
+This is a script to check the current version of the Cloud SQL instances and differences (in days) to the latest version in your GCP Projects.
+It will output in the cloud_sql_version.txt file:
+- Instance Name
+- Current Version
+- The available updated maintenance version
+- Days difference between the current version and the available maintenance version update
+
+After download, make sure to change the file mode to execute by running: chmod +x script.sh.
+You can download the sh file [here] (https://github.com/indragmx/csql-tools/blob/main/csql-version.sh).
+
+2. Check Cloud SQL Backup Size.
 This is a script to check the Cloud SQL On Demand Backup size in your GCP Projects.
 2 parameters can be used to run the script:
 1. -i  : Name of the Cloud SQL instance (Required)
@@ -9,7 +20,7 @@ This is a script to check the Cloud SQL On Demand Backup size in your GCP Projec
 After download, make sure to change the file mode to execute by running: chmod +x script.sh.
 You can download the sh file [here] (https://github.com/indragmx/csql-tools/blob/main/check_csql_backup_size.sh).
 
-2. Check Cloud SQL Maintenance Window
+3. Check Cloud SQL Maintenance Window
 This is a script to check all of the Cloud SQL instances in the project that currently does not have maintenance window set.
 2 parameters can be used to run the script:
 1. -i  : Name of the Cloud SQL instance (Required)
