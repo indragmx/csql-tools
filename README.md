@@ -10,7 +10,7 @@ It will output in the cloud_sql_version.txt file:<br>
 - Days difference between the current version and the available maintenance version update<br>
 <br>
 After download, make sure to change the file mode to execute by running: chmod +x script.sh.<br>
-You can download these script file <a href="https://github.com/indragmx/csql-tools/blob/main/csql_mw_version.sh">CSQL Maintenance Version</a> <br><br><br>
+You can download these script file <a href="https://github.com/indragmx/csql-tools/blob/main/csql_mw_version.sh">CSQL Maintenance Version</a><br><br><br>
   
   <li><strong>Check Cloud SQL Backup Size</strong></li>
 This is a script to check the Cloud SQL On Demand Backup size in your GCP Projects.<br>
